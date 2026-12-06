@@ -25,7 +25,6 @@ A formação leva do zero técnico até uma suíte de testes E2E rodando em pipe
 - [Para quem é](#-para-quem-é)
 - [Stack](#️-stack)
 - [Estrutura do projeto](#-estrutura-do-projeto)
-- [Nivelamento: JavaScript para QA](#-nivelamento-javascript-para-qa)
 - [Como executar](#-como-executar)
 - [Relatórios e evidências](#-relatórios-e-evidências)
 - [CI/CD](#-cicd)
@@ -87,49 +86,14 @@ O repositório tem duas frentes de estudo, cada uma na sua pasta:
 ```
 Automacao-Web-com-Playwright/
 ├── app-northwind/              # Projeto de automação com Playwright (App Northwind)
-├── js-para-qa/                 # Nivelamento de JavaScript para QA (Módulo 02)
 └── README.md
 ```
 
 | Pasta | Conteúdo |
 |---|---|
 | [`app-northwind/`](./app-northwind) | Suíte de testes E2E do App Northwind: Page Objects, fixtures, massa de dados, relatórios e configuração do Playwright |
-| [`js-para-qa/`](./js-para-qa) | Exercícios de JavaScript que dão a base para a automação |
 
 > A organização interna do `app-northwind/` (pastas `tests/`, `pages/`, `fixtures/`, `data/` etc.) vai sendo construída ao longo do Módulo 04.
-
----
-
-## 🧠 Nivelamento: JavaScript para QA
-
-A pasta `js-para-qa/` reúne os exercícios do **Módulo 02**. Ela nivela a base de JavaScript antes de entrar na automação. Cada arquivo trata de um tema e roda direto no Node.js, sem depender do Playwright.
-
-```
-js-para-qa/
-├── 01-variaveis.js             # let e const
-├── 02-tipos.js                 # string, number, boolean, array
-├── 03-operadores.js            # operadores e lógica condicional
-├── 04-arrays.js                # arrays e índices
-├── 05-funcoes.js               # funções, parâmetros e retorno
-├── 06-arrow-functions.js       # arrow functions
-├── 07-condicionais.js          # if/else
-├── 08-loops.js                 # for e forEach
-├── 09-async-await.js           # código assíncrono com async/await
-├── 10-try-catch.js             # tratamento de erros
-├── 11-assertions.js            # assertions e expect
-├── 12-objetos.js               # objetos chave/valor
-├── 13-metodos-array.js         # map, filter e find
-├── 14-classes.js               # classes e constructor
-└── 15-page-object-base.js      # this, métodos e a base do Page Object
-```
-
-Para executar um exercício, a partir da raiz do repositório:
-
-```bash
-node js-para-qa/01-variaveis.js
-```
-
-> 💡 A sequência termina no `15-page-object-base.js` de propósito: classes, `this` e métodos são exatamente o que você vai usar para montar os Page Objects no Módulo 04.
 
 ---
 
